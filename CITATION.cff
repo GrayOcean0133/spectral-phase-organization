@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Spectral Phase Organization in Neural Network Weights: An Exploratory Study of Latent Structures"
+abstract: "A transparent 3-6-2 network with hand-written backpropagation, step-by-step recording of 104 mechanistic channels, full complex FFT observation, phase-coherence ordering, complex SVD and control ensembles."
+authors:
+  - name: "GrayOcean0133"
+repository-code: "https://github.com/GrayOcean0133/spectral-phase-organization"
+license: MIT
+type: software
+version: 1.0.0
+date-released: 2026-12-04
+keywords:
+  - spectral analysis
+  - phase coherence
+  - neural network weights
+  - interpretability
+  - FFT

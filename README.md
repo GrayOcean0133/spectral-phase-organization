@@ -52,6 +52,7 @@ A minimal 3-6-2 network with fully hand-written backpropagation, observed step b
 ├── tests.py           13 mathematical correctness checks (`python tests.py`)
 ├── main.py            training CLI entry point
 ├── requirements.txt
+├── CITATION.cff        citation metadata
 ├── runs/default/      the recorded study: traces, figures, analysis artifacts
 ├── LICENSE            MIT
 └── README.md
