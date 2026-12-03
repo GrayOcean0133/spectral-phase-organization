@@ -247,6 +247,20 @@ All figures are **SVG**. Only the two genuinely dense objects are embedded as lo
 
 Because parameters drift over 10,000 steps, spectral energy concentrates near `k ≈ 0`; under a linear colour scale most bins look near zero. This is the true, untrended data. Weak components of a single channel are best seen in its A–F panel, and the log-power figures use per-panel 1%–99.9% percentile clipping for display only.
 
+Selected figures / 部分图：
+
+![Whole-network phase spectrum, rows ordered by phase coherence](runs/default/heatmaps/heatmap_J_phase.svg)
+
+*`arg F(k)` of all 104 channels, rows ordered by amplitude-weighted phase coherence (same order as G/H/I). 104 个通道的相位谱，行序由相位一致性给出。*
+
+![Phase coherence matrix](runs/default/analysis/coherence.svg)
+
+*104×104 phase-coherence matrix and its clustering. 相位一致性矩阵与聚类。*
+
+![Effective rank over time](runs/default/analysis/eff_rank_time.svg)
+
+*Effective rank in a 512-step window for the four time views. 四种时间视图下的滑动有效秩。*
+
 ---
 
 ## 6. Reproduce / 复现
