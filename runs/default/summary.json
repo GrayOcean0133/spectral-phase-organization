@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "steps": 10000,
+  "learning_rate": 0.01,
+  "batch_size": 1,
+  "dtype": "float64",
+  "normalize": true,
+  "init": "he_normal",
+  "n_train": 2048,
+  "n_test": 2000,
+  "param_count": 38,
+  "observe": true,
+  "first_loss": 0.7260040608180159,
+  "final_loss": 0.019485869331082154,
+  "train_accuracy": 0.97705078125,
+  "test_accuracy": 0.9775,
+  "probe_inputs": [
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      255
+    ],
+    [
+      200,
+      0,
+      50
+    ],
+    [
+      50,
+      0,
+      200
+    ],
+    [
+      128,
+      255,
+      0
+    ],
+    [
+      0,
+      255,
+      128
+    ],
+    [
+      255,
+      128,
+      128
+    ],
+    [
+      128,
+      128,
+      255
+    ]
+  ]
+}

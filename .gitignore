@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Run artifacts under runs/ are tracked on purpose: they are the study data.
+# Only transient files that the scripts never produce belong here.
+runs/**/tmp/
+runs/**/*.log

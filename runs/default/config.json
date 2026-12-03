@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "learning_rate": 0.01,
+  "steps": 10000,
+  "batch_size": 1,
+  "dtype": "float64",
+  "normalize": true,
+  "n_train": 2048,
+  "n_test": 2000,
+  "init": "he_normal",
+  "observe": true,
+  "probe_inputs": [
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      255
+    ],
+    [
+      200,
+      0,
+      50
+    ],
+    [
+      50,
+      0,
+      200
+    ],
+    [
+      128,
+      255,
+      0
+    ],
+    [
+      0,
+      255,
+      128
+    ],
+    [
+      255,
+      128,
+      128
+    ],
+    [
+      128,
+      128,
+      255
+    ]
+  ],
+  "stft": false,
+  "stft_window": 256,
+  "stft_hop": 128,
+  "out_dir": "runs/default",
+  "viz": "all"
+}
